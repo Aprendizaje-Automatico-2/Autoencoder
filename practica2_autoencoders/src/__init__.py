@@ -1,0 +1,1 @@
+"""Módulos principales para la Práctica 2: Autoencoders (Denoising y Superresolución)."""

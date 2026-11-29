@@ -1,0 +1,5 @@
+tarea,arquitectura,parametros,tiempo_entrenamiento_s,mse_test,psnr_test_db,ssim_test
+Denoising (sigma=0.4),Denso,484944,146.82,0.013333,19.2426,0.8615
+Denoising (sigma=0.4),Convolucional,211905,173.78,0.008098,21.2675,0.9158
+Superres (14x14 -> 28x28),Denso,334416,144.18,0.007972,21.8355,0.9266
+Superres (14x14 -> 28x28),Convolucional,144321,166.2,0.003476,25.2324,0.9719

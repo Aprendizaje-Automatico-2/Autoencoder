@@ -1,0 +1,5 @@
+nivel,sigma,mse_entrada,mse_reconstruida,psnr_entrada_db,psnr_reconstruida_db,ganancia_psnr_db,ssim_entrada,ssim_reconstruida
+Avanzado,0.2,0.021203,0.00386,16.7491,24.5259,7.7768,0.3562,0.9621
+Basico,0.4,0.079634,0.007782,11.0008,21.4492,10.4485,0.247,0.9181
+Avanzado,0.6,0.150101,0.013486,8.2451,19.0848,10.8398,0.1734,0.8587
+Avanzado,0.8,0.208466,0.020008,6.8167,17.3953,10.5786,0.1291,0.7943
